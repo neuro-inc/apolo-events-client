@@ -40,7 +40,7 @@ repos:
   - id: check-github-workflows
 - repo: https://github.com/astral-sh/uv-pre-commit
   # uv version.
-  rev: 0.13.10
+  rev: 0.13.13
   hooks:
     - id: uv-lock
 ci:
